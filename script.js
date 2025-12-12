@@ -80,7 +80,7 @@ const creatCardHtml = (data) => {
                 <a href="#" class="ticket-card-name">${item.name}</a>
               </h3>
               <p class="ticket-card-description">
-                    ${item.desc}
+                    ${item.description}
               </p>
             </div>
             <div class="ticket-card-info">
@@ -108,6 +108,7 @@ el.addBtn.addEventListener("click", () => {
   if (!validInputs()) return;
   let newObj = {
     id: Date.now(),
+    name:el.name.value.trim(),
     imgUrl: el.imgUrl.value.trim(),
     area: el.region.value.trim(),
     description: el.desc.value.trim(),
